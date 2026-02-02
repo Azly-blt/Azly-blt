@@ -8,6 +8,11 @@ My main tech stack is HTML, CSS and Java. The tools I love the most are Figma an
 
 I don't have a lot of projects for now but I plan of maintaining 2 repos until 2027.
 
+Fun facts :
+
+- I Don't like coffee
+- My favorite anime is Bleach
+- Hobbies : gym, music, gaming.
 
 
 <!--
