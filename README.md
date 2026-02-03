@@ -4,7 +4,7 @@ Hey I am Matthieu, a Computeur science student.
 
 I like building whatever I can imagine.
 
-My main tech stack is HTML, CSS and Java. The tools I love the most are Figma and notion.
+My main tech stack is HTML, CSS and Java. The tools I love the most are Figma and Notion.
 
 I don't have a lot of projects for now but I plan of maintaining 2 repos until 2027.
 
